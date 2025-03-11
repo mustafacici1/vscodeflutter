@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\FlutterSon.props" />
+</Project>
